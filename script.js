@@ -1,9 +1,9 @@
 const gifts = [
-  {title:"One thing I love about you",text:"I love the person you are, Ezekiel. Your little ways, your humour, the way you make me feel comfortable just being myself — all of it means so much to me. I hope you never feel like you have to be anyone other than you."},
-  {title:"A memory I'll keep",text:"Some of my favourite memories with you aren't even big or planned. They're the little conversations, the random laughs and the ordinary moments that somehow turn into something I want to remember. I'm grateful for every one of them."},
-  {title:"A reminder for you",text:"I hope you know how appreciated you are. I see the effort you make, I believe in you, and I hope you give yourself credit for all the things you do. You deserve good things, today and always."},
-  {title:"My wish for us",text:"I hope the year ahead is full of new memories, silly jokes, cosy days, adventures and lots of reasons to smile. I can't wait for all the little moments still waiting for us. Here's to more of them together."},
-  {title:"Merry Christmas, my favourite",text:"Merry Christmas, Ezekiel. Thank you for being part of my life and making it that little bit brighter. I hope today reminds you how special you are to me. If I could wrap up one thing for you, it would be the feeling of knowing just how loved and appreciated you are. ♡"}
+  {title:"One thing I love about you",text:"I love the person you are Ezekiel!! <3 Your thoughtfulness, your humour, the way you make me feel comfortable and happy just being myself everything you do means so much to me babyy I hope you never feel like you have to be anyone other than yourself my loveee you're so perfect"},
+  {title:"A memory I'll keep",text:"Some of my favourite memories with you aren't even like grand and amazing but like they're the little conversations we have and the random times you make me laugh over something dummmmb and the stupid robllox games we play together. I'm grateful for every one of them."},
+  {title:"A reminder for you baby",text:"I hope you know how appreciated you are my love!! I see the effort you always make and I hope you give yourself credit for all the things you do baby youre so amazing baby! :)"},
+  {title:"My wish for us",text:"I hope the year ahead maybe in summer I can come to California orrrr you can some to Spain HOPEFULLY !! Even if we dont I hope our silly jokes, and love for eachother still remains and we're stilll strong and and and the best couple in the world!!"},
+  {title:"Merry Christmas, my handsome boy",text:"Merry Christmas!!! Ezekiel <3 Thank you for being part of my life and making it sooo much better baby I hope today reminds you how special you are to me you're the best boyfriend ever! I know we agreed on no gifts buuut I just had to baby♡"}
 ];
 const modal=document.getElementById("modal"),title=document.getElementById("messageTitle"),body=document.getElementById("messageText");
 let current=0;
