@@ -15,8 +15,18 @@ modal.addEventListener("click",e=>{if(e.target===modal)closeGift()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeGift()});
 document.getElementById("nextGift").addEventListener("click",()=>openGift((current+1)%gifts.length));
 
-// Original gentle bell-like melody. Browsers require the visitor to press play first.
-let audio=null,timer=null,playing=false,index=0;
-const notes=[659.25,783.99,880,783.99,659.25,587.33,523.25,587.33,659.25,783.99,659.25,587.33];
-function note(freq){const osc=audio.createOscillator(),gain=audio.createGain();osc.type="sine";osc.frequency.value=freq;gain.gain.setValueAtTime(.0001,audio.currentTime);gain.gain.exponentialRampToValueAtTime(.065,audio.currentTime+.025);gain.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+.42);osc.connect(gain);gain.connect(audio.destination);osc.start();osc.stop(audio.currentTime+.45)}
-document.getElementById("musicButton").addEventListener("click",async()=>{if(!audio)audio=new(window.AudioContext||window.webkitAudioContext)();if(audio.state==="suspended")await audio.resume();playing=!playing;const label=document.getElementById("musicLabel");if(playing){const play=()=>{if(playing){note(notes[index++%notes.length])}};play();timer=setInterval(play,480);label.textContent="Pause the Christmas tune"}else{clearInterval(timer);label.textContent="Play a little Christmas tune"}});
+const music = new Audio("Justin Bieber Mistletoe Official Music Video");
+music.loop = true;
+music.volume = 0.4;
+
+document.getElementById("musicButton").addEventListener("click", async () => {
+  const label = document.getElementById("musicLabel");
+
+  if (music.paused) {
+    await music.play();
+    label.textContent = "Pause Christmas music";
+  } else {
+    music.pause();
+    label.textContent = "Play Christmas music";
+  }
+});
