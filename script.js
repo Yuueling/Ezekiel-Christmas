@@ -15,7 +15,7 @@ modal.addEventListener("click",e=>{if(e.target===modal)closeGift()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeGift()});
 document.getElementById("nextGift").addEventListener("click",()=>openGift((current+1)%gifts.length));
 
-const music = new Audio("Justin Bieber Mistletoe Official Music Video");
+const music = new Audio("Justin Bieber Mistletoe Official Music Video.mp3");
 music.loop = true;
 music.volume = 0.4;
 
